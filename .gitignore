@@ -1,0 +1,4 @@
+# Hermes project-level data (not polluting ~/)
+.data/
+.direnv/
+result
